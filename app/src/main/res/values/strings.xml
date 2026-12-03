@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">ams</string>
+    <string name="label_username">Nama pengguna</string>
+    <string name="label_password">Kata sandi</string>
+</resources>

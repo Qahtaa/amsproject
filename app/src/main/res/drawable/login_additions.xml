@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Tambahkan isi file ini ke colors.xml dan strings.xml milikmu,
+     atau biarkan sebagai file terpisah (nama resource tidak boleh bentrok). -->
+<resources>
+    <color name="ams_blue_header">#1E3F9E</color>
+    <color name="input_bg">#F8F9FB</color>
+    <color name="input_border">#E5E7EB</color>
+
+    <string name="label_username">Nama Pengguna/NIK<font color="#E53935">*</font></string>
+    <string name="label_password">Kata Sandi<font color="#E53935">*</font></string>
+</resources>

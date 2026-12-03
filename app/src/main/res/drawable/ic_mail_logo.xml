@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Ikon amplop putih sementara. Ganti dengan logo AMS versi putih milikmu bila ada. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="56dp"
+    android:height="56dp"
+    android:viewportWidth="48"
+    android:viewportHeight="48">
+    <path
+        android:strokeColor="#FFFFFF"
+        android:strokeWidth="2.5"
+        android:strokeLineJoin="round"
+        android:pathData="M8,18L8,38Q8,40 10,40L38,40Q40,40 40,38L40,18M8,18L24,6L40,18M8,18L24,29L40,18" />
+</vector>
